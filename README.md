@@ -51,72 +51,45 @@ problems, and continuously improving my skills.
 
 ------------------------------------------------------------------------
 
-## 🚀 Featured Project
-
-### [Web Data Harvesting and Scanning Tool](https://github.com/ankit-singh-engineer1/Web-Data-Harvesting-and-Scanning-Tool)
-
-A web application for crawling, analyzing, and scanning website URLs.
-
--   Angular, TypeScript, and SCSS frontend
--   Python and FastAPI backend
--   Multithreaded URL processing with a thread-safe queue
--   Built to support efficient website scanning and data collection
-
-------------------------------------------------------------------------
-
 ## 📊 GitHub Statistics
 
-```{=html}
-<p align="center">
-```
-`<img src="https://github-readme-stats.vercel.app/api?username=asnr1010&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" alt="Ankit's GitHub statistics" />`{=html}
-`<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asnr1010&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages" />`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<img src="https://streak-stats.demolab.com?user=asnr1010&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />`{=html}
-```{=html}
-</p>
-```
+<div align="center">
+
+  <img src="https://github-readme-stats.vercel.app/api?username=ankit-singh-engineer1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" alt="GitHub Statistics" />
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankit-singh-engineer1&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+
+  <br/>
+
+  <img src="https://streak-stats.demolab.com?user=ankit-singh-engineer1&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+
+</div>
+
+---
+
 
 ------------------------------------------------------------------------
 
 ## 🌐 Connect With Me
 
-```{=html}
-<p align="left">
-```
-`<a href="https://www.linkedin.com/" target="_blank">`{=html}
-`<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />`{=html}
-`</a>`{=html}
-`<a href="https://www.quora.com/profile/Ankit-Singh-12588" target="_blank">`{=html}
-`<img src="https://img.shields.io/badge/Quora-B92B27?style=for-the-badge&logo=quora&logoColor=white" alt="Quora" />`{=html}
-`</a>`{=html}
-`<a href="https://www.youtube.com/channel/UCyok-F_IoYM9rpK2bXP9b2Q" target="_blank">`{=html}
-`<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />`{=html}
-`</a>`{=html} `<a href="mailto:ankitsingh341217@gmail.com">`{=html}
-`<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />`{=html}
-`</a>`{=html}
-```{=html}
-</p>
-```
+<div align="center">
+
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+  [![Quora](https://img.shields.io/badge/Quora-B92B27?style=for-the-badge&logo=quora&logoColor=white)](https://www.quora.com/profile/Ankit-Singh-12588)
+  [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCyok-F_IoYM9rpK2bXP9b2Q)
+  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ankitsingh341217@gmail.com)
+
+</div>
+
+---
+
+<div align="center">
+
+  *Building. Learning. Improving. Repeating.*
+
+  ![Profile Views](https://komarev.com/ghpvc/?username=asnr1010&label=Profile%20Views&color=0e75b6&style=flat)
+
+</div>
+
 
 ------------------------------------------------------------------------
-
-```{=html}
-<p align="center">
-```
-`<i>`{=html}Building. Learning. Improving. Repeating.`</i>`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<img src="https://komarev.com/ghpvc/?username=asnr1010&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />`{=html}
-```{=html}
-</p>
-```
