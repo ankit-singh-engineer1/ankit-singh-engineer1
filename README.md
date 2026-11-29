@@ -2,9 +2,6 @@
 
 ### Software Engineer \| Full-Stack Developer \| Problem Solver
 
-Software Engineer at **Bread Financial** · M.Tech, **IIT (BHU),
-Varanasi**
-
 I enjoy building useful software, solving challenging engineering
 problems, and continuously improving my skills.
 
