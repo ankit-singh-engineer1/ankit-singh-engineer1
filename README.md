@@ -9,11 +9,11 @@ I enjoy building useful software, solving challenging engineering
 problems, and continuously improving my skills.
 
 -   💼 Software Engineer at Bread Financial
--   🎓 M.Tech in Systems Engineering, IIT (BHU), Varanasi
+-   🎓 M.Tech, IIT (BHU), Varanasi
 -   💻 Working with Angular, TypeScript, and frontend engineering
--   🚀 Exploring backend development with Python, FastAPI, and
+-   🚀 Backend development with Python, FastAPI, and
     PostgreSQL
--   🧠 Interested in Data Structures, Algorithms, and problem-solving
+-   🧠 Data Structures, Algorithms, and problem-solving
 -   🌱 Always learning and building
 
 ------------------------------------------------------------------------
@@ -81,16 +81,6 @@ A web application for crawling, analyzing, and scanning website URLs.
 ```{=html}
 </p>
 ```
-
-------------------------------------------------------------------------
-
-## 🧩 Problem Solving
-
--   [LeetCode](https://leetcode.com/asnr1010/)
--   [GeeksforGeeks](https://auth.geeksforgeeks.org/user/asnr1010)
--   [Coding Ninjas /
-    Code360](https://www.naukri.com/code360/profile/asnr1010)
--   [GATE Overflow](https://gateoverflow.in/user/Kiyoshi)
 
 ------------------------------------------------------------------------
 
