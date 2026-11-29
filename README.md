@@ -1,52 +1,132 @@
+# Hi, I'm Ankit Singh 👋
 
+### Software Engineer \| Full-Stack Developer \| Problem Solver
 
-<!--
----
-title: "Link in Xaringan"
-output: xaringan::moon_reader
----
+Software Engineer at **Bread Financial** · M.Tech, **IIT (BHU),
+Varanasi**
 
-```{css, echo=FALSE}
-.link-style1 a {
-  color: blue;
-  text-decoration: underline;
-}
+I enjoy building useful software, solving challenging engineering
+problems, and continuously improving my skills.
 
-.link-style2 a {
- color: blue;
-}
+-   💼 Software Engineer at Bread Financial
+-   🎓 M.Tech in Systems Engineering, IIT (BHU), Varanasi
+-   💻 Working with Angular, TypeScript, and frontend engineering
+-   🚀 Exploring backend development with Python, FastAPI, and
+    PostgreSQL
+-   🧠 Interested in Data Structures, Algorithms, and problem-solving
+-   🌱 Always learning and building
 
+------------------------------------------------------------------------
+
+## 🛠️ Tech Stack
+
+### Languages
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+### Frontend
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+
+### Backend & Databases
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Tools & Platforms
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
+
+------------------------------------------------------------------------
+
+## 🚀 Featured Project
+
+### [Web Data Harvesting and Scanning Tool](https://github.com/ankit-singh-engineer1/Web-Data-Harvesting-and-Scanning-Tool)
+
+A web application for crawling, analyzing, and scanning website URLs.
+
+-   Angular, TypeScript, and SCSS frontend
+-   Python and FastAPI backend
+-   Multithreaded URL processing with a thread-safe queue
+-   Built to support efficient website scanning and data collection
+
+------------------------------------------------------------------------
+
+## 📊 GitHub Statistics
+
+```{=html}
+<p align="center">
+```
+`<img src="https://github-readme-stats.vercel.app/api?username=asnr1010&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" alt="Ankit's GitHub statistics" />`{=html}
+`<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asnr1010&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages" />`{=html}
+```{=html}
+</p>
+```
+```{=html}
+<p align="center">
+```
+`<img src="https://streak-stats.demolab.com?user=asnr1010&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />`{=html}
+```{=html}
+</p>
 ```
 
-# Adding Email and website link
+------------------------------------------------------------------------
 
-E-mail: .link-style1[[example@gmail.com](mailto:example@gmail.com)]
+## 🧩 Problem Solving
 
-Also visit this page .link-style2[[wikipedia](https://en.wikipedia.org/wiki/Main_Page)]
--->
+-   [LeetCode](https://leetcode.com/asnr1010/)
+-   [GeeksforGeeks](https://auth.geeksforgeeks.org/user/asnr1010)
+-   [Coding Ninjas /
+    Code360](https://www.naukri.com/code360/profile/asnr1010)
+-   [GATE Overflow](https://gateoverflow.in/user/Kiyoshi)
 
+------------------------------------------------------------------------
 
-<h2 align="center">Hello, Everyone! :wave: </h2>
+## 🌐 Connect With Me
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=asnr1010&label=Profile%20views&color=0e75b6&style=flat" alt="asnr1010" /> </p>
-
-
-📫 How to reach me : [Click Here!](mailto:ankitsingh341217@gmail.com)
-
-<h3 align="left">Connect with me :</h3>
+```{=html}
 <p align="left">
-<a href="https://www.quora.com/profile/Ankit-Singh-12588" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/0/09/Quora_icon.svg" alt="Quora_logo" height="50" /></a>
-<a href="https://auth.geeksforgeeks.org/user/asnr1010" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="asnr1010" height="46"/></a>
-<a href="https://www.youtube.com/channel/UCyok-F_IoYM9rpK2bXP9b2Q" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/7/72/YouTube_social_white_square_%282017%29.svg" alt="Youtube_logo" height="50" /></a> 
-<a href="https://www.google.com/maps/contrib/102474356353252782913/photos/@25.2643669,82.9860454,16z/data=!3m1!4b1!4m3!8m2!3m1!1e1?entry=ttu" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/3/39/Google_Maps_icon_%282015-2020%29.svg" alt="Maps_logo" height="50" /></a>  
-<a href="https://leetcode.com/asnr1010/" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/8/8e/LeetCode_Logo_1.png" alt="leetcode_logo" height="50" /></a>
-<a href="https://www.naukri.com/code360/profile/asnr1010" target="blank"><img align="center" src="https://www.codingninjas.com/careercamp/wp-content/uploads/2022/06/logo-05.png" alt="coding_ninja_logo" height="50" /></a>
- <a href="https://gateoverflow.in/user/Kiyoshi" target="blank"><img align="center" src="https://avatars.githubusercontent.com/u/47265850?s=200&v=4" alt="gate_overflow_logo" height="50" /></a>  
+```
+`<a href="https://www.linkedin.com/" target="_blank">`{=html}
+`<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />`{=html}
+`</a>`{=html}
+`<a href="https://www.quora.com/profile/Ankit-Singh-12588" target="_blank">`{=html}
+`<img src="https://img.shields.io/badge/Quora-B92B27?style=for-the-badge&logo=quora&logoColor=white" alt="Quora" />`{=html}
+`</a>`{=html}
+`<a href="https://www.youtube.com/channel/UCyok-F_IoYM9rpK2bXP9b2Q" target="_blank">`{=html}
+`<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />`{=html}
+`</a>`{=html} `<a href="mailto:ankitsingh341217@gmail.com">`{=html}
+`<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />`{=html}
+`</a>`{=html}
+```{=html}
 </p>
+```
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.credly.com/badges/f091b589-2caa-4eb2-9d50-9934612fa918/public_url" target="_blank" rel="noreferrer"> <img src="https://images.credly.com/size/680x680/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="opencv" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40" style="margin-right:10px;" /> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a><a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a>  </p>
+------------------------------------------------------------------------
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=asnr1010&show_icons=true&locale=en&layout=compact" alt="asnr1010" /></p>*
-
-<!--  <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=asnr1010&show_icons=true&locale=en" alt="asnr1010" /></p>-->
+```{=html}
+<p align="center">
+```
+`<i>`{=html}Building. Learning. Improving. Repeating.`</i>`{=html}
+```{=html}
+</p>
+```
+```{=html}
+<p align="center">
+```
+`<img src="https://komarev.com/ghpvc/?username=asnr1010&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />`{=html}
+```{=html}
+</p>
+```
