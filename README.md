@@ -6,7 +6,7 @@ I enjoy building useful software, solving challenging engineering
 problems, and continuously improving my skills.
 
 -   💼 Software Engineer at Bread Financial
--   🎓 M.Tech, IIT (BHU), Varanasi
+-   🎓 M.Tech — IIT (BHU), Varanasi
 -   💻 Working with Angular, TypeScript, and frontend engineering
 -   🚀 Backend development with Python, FastAPI, and
     PostgreSQL
